@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentral Komputer | Your Trusted Tech Partner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sentral<span>Komputer</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact" class="btn-nav">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero & Gallery Slider Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Solusi Terpercaya <span>Service & CCTV</span> Anda</h1>
+            <p>Melayani service komputer, laptop, All-in-One (AIO), dan printer, serta jasa pemasangan dan perbaikan CCTV dengan pengerjaan rapi dan bergaransi.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Lihat Layanan</a>
+                <a href="#contact" class="btn btn-secondary">Kunjungi Toko</a>
+            </div>
+        </div>
+
+        <!-- Baris Kegiatan Geser ke Kanan -->
+        <div class="container activity-section">
+            <div class="activity-header">
+                <div>
+                    <h3>Dokumentasi Kegiatan Pengerjaan</h3>
+                    <p>Arsip hasil service dan pemasangan CCTV terbaru di Sentral Komputer.</p>
+                </div>
+                <button type="button" class="activity-next-btn" id="activityNextBtn" aria-label="Geser kegiatan ke kanan">
+                    Geser →
+                </button>
+            </div>
+
+            <div class="activity-track-wrap">
+                <div class="activity-grid" id="activityGrid"></div>
+            </div>
+        </div>
+
+        <!-- Pure CSS Gallery Slider -->
+        <!-- Gallery Slider Otomatis -->
+        <div id="gallery" class="container slider-wrapper">
+            <div class="slider" id="autoSlider">
+                <div class="slides" id="slidesContainer"></div>
+                <div class="slider-dots" id="dotsContainer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Solusi lengkap perbaikan perangkat IT dan sistem keamanan CCTV untuk rumah, kantor, maupun toko.</p>
+            </div>
+            <div class="services-grid">
+                <div class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Service Komputer & Laptop</h3>
+                    <p>Perbaikan hardware & software, ganti LCD/keyboard, instal ulang OS, pembersihan debu, ganti thermal paste, serta upgrade SSD & RAM.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🖥️</div>
+                    <h3>Service PC All-in-One (AIO)</h3>
+                    <p>Penanganan khusus PC AIO untuk masalah mati total, overheat, layar bergaris, maupun peningkatan performa dan penyimpanan.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🖨️</div>
+                    <h3>Service Printer</h3>
+                    <p>Perbaikan printer macet, hasil cetak bergaris/putus-putus, reset sistem, perawatan rutin, hingga penggantian sparepart.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📹</div>
+                    <h3>Pemasangan & Perbaikan CCTV</h3>
+                    <p>Instalasi CCTV baru untuk rumah atau tempat usaha, setting pantauan lewat HP, serta perbaikan kamera mati, DVR/NVR, atau kabel bermasalah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Kenapa Memilih Sentral Komputer?</h2>
+                <p>Sentral Komputer hadir untuk memastikan perangkat kerja dan sistem keamanan Anda selalu berjalan optimal. Dari perawatan komputer, laptop, AIO, dan printer hingga instalasi CCTV, semua ditangani dengan teliti oleh teknisi berpengalaman.</p>
+                <ul class="about-features">
+                    <li>✔ Pengerjaan cepat, rapi, dan transparan</li>
+                    <li>✔ Sparepart & perangkat CCTV berkualitas</li>
+                    <li>✔ Konsultasi kerusakan dan estimasi biaya jelas</li>
+                    <li>✔ Layanan garansi untuk kepuasan pelanggan</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>5+</h3>
+                    <p>Bertahun-tahun Melayani Kebutuhan Teknologi</p>
+                </div>
+                <div class="stat-box">
+                    <h3>1,500+</h3>
+                    <p>Pelanggan yang Puas</p>
+                </div>
+                <div class="stat-box">
+                    <h3>2,000+</h3>
+                    <p>Perangkat Diperbaiki</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Kualitas Terjamin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Visit or Message Us Today</h2>
+                <p>Need a quick repair estimate or looking for a specific component? Reach out to our team.</p>
+
+                <div class="contact-layout">
+                    <!-- Info & Jam Operasional Detail -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <strong>📍 Store Location</strong>
+                            <p>Jl. Sudirman No. 123 (Ganti dengan alamat Sentral Komputer)</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <strong>📞 Phone / WhatsApp</strong>
+                            <p><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a></p>
+                        </div>
+
+                        <div class="contact-item hours-box">
+                            <strong>🕒 Jam Operasional Detail</strong>
+                            <ul class="hours-list">
+                                <li><span>Senin – Jumat</span><span>09:00 – 20:00 WIB</span></li>
+                                <li><span>Sabtu</span><span>09:00 – 18:00 WIB</span></li>
+                                <li><span>Minggu</span><span class="status-closed">Tutup (Janji Temu WA)</span></li>
+                                <li><span>Tanggal Merah</span><span>10:00 – 17:00 WIB</span></li>
+                            </ul>
+                            <small class="hours-note">Antrian servis diterima maksimal 30 menit sebelum tutup.</small>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Embed -->
+                    <div class="map-box">
+                        <iframe
+                            title="Lokasi SENTRAL KOMPUTER di Google Maps"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.8041432009773!2d103.7765107!3d-3.6321456999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3a1d81eb0597d7%3A0x4dc63bbb374b7935!2sSENTRAL%20KOMPUTER!5e0!3m2!1sid!2sid!4v1798203110326!5m2!1sid!2sid"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sentral Komputer. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="gallery-data.js"></script>
+    <script>
+        const slidesContainer = document.getElementById('slidesContainer');
+        const dotsContainer = document.getElementById('dotsContainer');
+        const activityGrid = document.getElementById('activityGrid');
+        const activityNextBtn = document.getElementById('activityNextBtn');
+        const slider = document.getElementById('autoSlider');
+
+        const items = typeof activities !== 'undefined' ? activities : galleryItems;
+        let currentIndex = 0;
+        let autoSlideTimer;
+
+        items.forEach((item, index) => {
+            const photoList = item.photos && item.photos.length ? item.photos : [item.image];
+            const coverIndex = item.sliderIndex !== undefined ? item.sliderIndex : 0;
+            const sliderPhoto = photoList[coverIndex] || photoList[0];
+
+            // 1. Slider atas: 1 foto perwakilan per kegiatan
+            const slide = document.createElement('div');
+            slide.className = 'slide';
+            slide.style.minWidth = '100%';
+            slide.innerHTML = `
+                <img src="${sliderPhoto}" alt="${item.title}" loading="lazy">
+                <div class="slide-caption">
+                    <h3>${item.title}</h3>
+                    <p>${item.desc}</p>
+                </div>
+            `;
+            slidesContainer.appendChild(slide);
+
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.setAttribute('aria-label', `Slide ${index + 1}`);
+            dot.addEventListener('click', () => goToSlide(index));
+            dotsContainer.appendChild(dot);
+
+            // 2. Baris bawah: semua foto/kegiatan dalam satu baris
+            photoList.forEach((photoUrl, pIndex) => {
+                const card = document.createElement('div');
+                card.className = 'activity-box';
+                card.innerHTML = `
+                    <div class="activity-img">
+                        <img src="${photoUrl}" alt="${item.title} - ${pIndex + 1}" loading="lazy">
+                    </div>
+                    <div class="activity-content">
+                        <h4>${item.title}</h4>
+                        <p>${item.desc}</p>
+                    </div>
+                `;
+                activityGrid.appendChild(card);
+            });
+        });
+
+        // Tombol geser ke kanan saja untuk baris kegiatan
+        if (activityNextBtn && activityGrid) {
+            activityNextBtn.addEventListener('click', () => {
+                const step = Math.max(280, activityGrid.clientWidth * 0.75);
+                const maxScroll = activityGrid.scrollWidth - activityGrid.clientWidth;
+
+                if (activityGrid.scrollLeft + 8 >= maxScroll) {
+                    activityGrid.scrollTo({ left: 0, behavior: 'smooth' });
+                } else {
+                    activityGrid.scrollBy({ left: step, behavior: 'smooth' });
+                }
+            });
+        }
+
+        const dots = dotsContainer.querySelectorAll('button');
+
+        function updateSlider() {
+            slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+            dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+        }
+
+        function goToSlide(index) {
+            currentIndex = index;
+            updateSlider();
+            restartTimer();
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % dots.length;
+            updateSlider();
+        }
+
+        function startTimer() {
+            if (dots.length > 1) {
+                autoSlideTimer = setInterval(nextSlide, 3000);
+            }
+        }
+
+        function restartTimer() {
+            clearInterval(autoSlideTimer);
+            startTimer();
+        }
+
+        slider.addEventListener('mouseenter', () => clearInterval(autoSlideTimer));
+        slider.addEventListener('mouseleave', startTimer);
+
+        if (dots.length > 0) {
+            updateSlider();
+            startTimer();
+        }
+    </script>
+</body>
+</body>
+</html>
+
